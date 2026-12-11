@@ -1,7 +1,0 @@
-:root{
-    --fuente-principal: "Archivo Narrow", sans-serif;
-}
-
-body{
-    font-family: var(--fuente-principal);
-}
